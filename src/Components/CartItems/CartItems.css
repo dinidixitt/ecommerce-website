@@ -1,0 +1,155 @@
+.cart {
+  width: 80%;
+  margin: 40px auto;
+  font-family: Arial, sans-serif;
+  color: #111;
+}
+
+.cart-items {
+  display: flex;
+  flex-direction: column;
+  gap: 15px; /* ✅ gap kam kiya */
+}
+
+/* --- Header row --- */
+.cart-items-format-main {
+  display: grid;
+  grid-template-columns: 1.2fr 2fr 1fr 1fr 1fr 0.5fr;
+  align-items: center;
+  padding: 15px 0;
+  text-align: center;
+  font-weight: bold;
+  font-size: 15px;
+  border-bottom: 1px solid #e0e0e0;
+  background-color: transparent; /* ✅ light bg hata diya */
+}
+
+/* --- Product row --- */
+.cart-items-format {
+  display: grid;
+  grid-template-columns: 1.2fr 2fr 1fr 1fr 1fr 0.5fr;
+  align-items: center;
+  padding: 18px 0;
+  text-align: center;
+  font-size: 14px;
+  border-bottom: 1px solid #f0f0f0;
+}
+
+.cart-icon-product-icon {
+  width: 80px;
+  height: 80px;
+  object-fit: contain;
+  margin: 0 auto;
+}
+
+.cartitems-quantity {
+  width: 40px;
+  height: 30px;
+  border: 1px solid #ddd;
+  text-align: center;
+  background-color: #fafafa;
+  margin: 0 auto;
+  font-size: 14px;
+  font-weight: bold;
+}
+
+.cart-items-remove-icon {
+  width: 20px;
+  height: 20px;
+  cursor: pointer;
+  margin: 0 auto;
+}
+
+/* --- Cart bottom section --- */
+.cart-down {
+  display: flex;
+  justify-content:flex-start;
+  margin-top: 30px; /* ✅ gap thoda kam */
+  gap: 10px;        /* ✅ promo aur total ke beech distance kam */
+  flex-wrap: wrap;
+}
+
+.promo-code{
+    /* background-color: #555; */
+    width: 33%;
+    padding-left: 150px;
+}
+
+.cart-total {
+  flex: 0 0 500px;   /* ✅ thoda elongated */
+  padding: 15px 0;   /* ✅ box look remove */
+}
+
+.cart-total h1 {
+  margin-bottom: 20px;
+  font-size: 20px;
+}
+
+.cart-total-item {
+  display: flex;
+  justify-content: space-between;
+  margin: 12px 0;
+  font-size: 14px;
+}
+
+.cart-total-item h3 {
+  margin: 0;
+  font-weight: bold;
+}
+
+.cart-total button {
+  width: 200px;         /* ✅ chhota kar diya */
+  padding: 10px;
+  margin-top: 20px;
+  border: none;
+  background-color: #e53935;
+  color: #fff;
+  cursor: pointer;
+  font-weight: bold;
+  font-size: 14px;
+  transition: 0.2s ease;
+}
+
+.cart-total button:hover {
+  background-color: #c62828;
+}
+
+/* --- Promo code box --- */
+.cartitems-promocode {
+  flex: 0 0 280px;
+  padding: 10px 0;    /* ✅ box look remove */
+}
+
+.cartitems-promocode p {
+  margin-bottom: 10px;
+  color: #555;       /* ✅ greyish tone */
+  font-size: 16px;
+}
+
+.cartitems-promobox {
+  display: flex;
+  gap: 8px;
+}
+
+.cartitems-promobox input {
+  flex: 1;
+  padding: 8px;
+  border: 1px solid #ddd;
+  font-size: 14px;
+  background: #eae8e8;
+}
+
+.cartitems-promobox button {
+  padding: 8px 14px;
+  border: none;
+  background-color: #000;
+  color: #ffffff;
+  cursor: pointer;
+  font-weight: bold;
+  font-size: 13px;
+  transition: 0.2s ease;
+}
+
+.cartitems-promobox button:hover {
+  background-color: #333;
+}

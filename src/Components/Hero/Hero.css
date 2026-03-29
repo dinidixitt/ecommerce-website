@@ -1,0 +1,247 @@
+.hero { 
+    height: 90vh;
+    background: linear-gradient(180deg, #fde1ff, #e1ffea22 60%);
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 8%;
+    gap: 40px;
+}
+
+/* Left Section */
+.hero-left {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 20px;
+    line-height: 1.2;
+}
+
+.hero-text-block {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.hero-left h2 {
+    color: #090909;
+    font-size: 22px;
+    font-weight: 600;
+    margin: 0;
+}
+
+.hero-left p {
+    color: #171717;
+    font-size: 60px;
+    font-weight: 700;
+    margin: 0;
+}
+
+/* Hand Icon */
+.hero-hand-icon {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.hero-hand-icon img {
+    width: 70px;
+}
+
+/* Latest Button */
+.hero-latest-btn {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 12px;
+    width: 250px;
+    height: 60px;
+    border-radius: 50px;
+    margin-top: 25px;
+    background: #ff4141;
+    color: white;
+    font-size: 18px;
+    font-weight: 500;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.hero-latest-btn:hover {
+    background: #e63939;
+    transform: translateY(-3px);
+    box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+}
+
+/* Right Section */
+.hero-right {
+    flex: 1;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.hero-right img {
+    max-width: 420px;
+    width: auto;
+    min-width: 250px;
+    max-height: 85vh;
+    height: auto;
+    object-fit: contain;
+}
+
+/* ===== RESPONSIVE ===== */
+
+/* 1280px and below */
+@media (max-width: 1280px) {
+    .hero-left p {
+        font-size: 50px;
+    }
+    .hero-hand-icon img {
+        width: 60px;
+    }
+    .hero-latest-btn {
+        width: 220px;
+        height: 55px;
+        font-size: 16px;
+    }
+    .hero-right img {
+        max-width: 400px;
+        max-height: 80vh;
+    }
+}
+
+/* 1024px and below */
+@media (max-width: 1024px) {
+    .hero-left p {
+        font-size: 45px;
+    }
+    .hero-hand-icon img {
+        width: 55px;
+    }
+    .hero-latest-btn {
+        width: 200px;
+        height: 50px;
+        font-size: 15px;
+    }
+    .hero-right img {
+        max-width: 380px;
+        max-height: 75vh;
+    }
+}
+
+/* 850px - 800px → still side-by-side, narrow tablets */
+@media (max-width: 850px) and (min-width: 801px) {
+    .hero {
+        gap: 25px;
+    }
+    .hero-left p {
+        font-size: 43px;
+    }
+    .hero-right img {
+        max-width: 360px;
+        max-height: 70vh;
+    }
+    .hero-latest-btn {
+        width: 195px;
+        height: 50px;
+        font-size: 14px;
+    }
+    .hero-hand-icon {
+        gap: 12px;
+    }
+    .hero-hand-icon img {
+        width: 52px;
+    }
+    .hero-text-block {
+        gap: 8px;
+    }
+}
+
+/* 800px and below → stacked layout for smaller devices */
+@media (max-width: 800px) {
+    .hero {
+        flex-direction: column;
+        text-align: center;
+        height: auto;
+        padding: 40px 5%;
+        gap: 25px;
+    }
+
+    .hero-left {
+        align-items: center;
+    }
+
+    .hero-left h2 {
+        font-size: 20px;
+    }
+
+    .hero-left p {
+        font-size: 38px;
+        text-align: center;
+    }
+
+    .hero-hand-icon {
+        justify-content: center;
+    }
+
+    .hero-hand-icon img {
+        width: 48px;
+    }
+
+    .hero-latest-btn {
+        width: 180px;
+        height: 46px;
+        font-size: 14px;
+        margin-top: 20px;
+    }
+
+    .hero-right {
+        margin-top: 20px;
+    }
+
+    .hero-right img {
+        max-width: 320px;
+        max-height: 60vh;
+    }
+
+    .hero-text-block {
+        gap: 8px;
+    }
+}
+
+/* 500px and below → mobile stacked layout */
+@media (max-width: 500px) {
+    .hero-left h2 {
+        font-size: 18px;
+    }
+
+    .hero-left p {
+        font-size: 28px;
+    }
+
+    .hero-hand-icon {
+        justify-content: center;
+    }
+
+    .hero-hand-icon img {
+        width: 40px;
+    }
+
+    .hero-latest-btn {
+        width: 160px;
+        height: 44px;
+        font-size: 13px;
+        margin-top: 15px;
+    }
+
+    .hero-right img {
+        max-width: 300px;
+        min-width: 250px;
+        max-height: 50vh;
+    }
+
+    .hero-text-block {
+        gap: 6px;
+    }
+}

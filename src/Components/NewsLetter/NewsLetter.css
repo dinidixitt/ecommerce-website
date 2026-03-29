@@ -1,0 +1,115 @@
+.newsletter {
+  width: 65%;
+  max-width: 700px;
+  min-width: 280px;
+  height: auto;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  margin: auto;
+  padding: 40px 20px;
+  margin-bottom: 150px;
+  background: linear-gradient(180deg, #fde1ff 0%, #e1ffea22 60%);
+  gap: 20px;
+  border-radius: 15px;
+  box-sizing: border-box;
+}
+
+.newsletter h1 {
+  color: #171717;
+  font-size: 36px;
+  font-weight: 600;
+  text-align: center;
+  margin: 0;
+}
+
+.newsletter p {
+  color: #171717;
+  font-size: 18px;
+  text-align: center;
+  margin: 0;
+}
+
+.newsletter div {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 15px;
+  margin-top: 10px;
+  width: 100%;
+  max-width: 500px;
+  box-sizing: border-box;
+}
+
+.newsletter input {
+  flex: 1;
+  padding: 14px 20px;
+  border: 1px solid #e3e3e3;
+  border-radius: 30px;
+  outline: none;
+  font-size: 16px;
+  box-sizing: border-box;
+}
+
+.newsletter button {
+  padding: 14px 30px;
+  background: #ff4141;
+  border: none;
+  border-radius: 30px;
+  color: #fff;
+  font-size: 16px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.3s ease-in-out;
+}
+
+.newsletter button:hover {
+  background: #e63636;
+  transform: translateY(-2px);
+}
+
+/* ===== RESPONSIVE ===== */
+
+/* 1280px and below */
+@media (max-width: 1280px) {
+  .newsletter h1 { font-size: 32px; }
+  .newsletter p { font-size: 16px; }
+  .newsletter input { padding: 12px 18px; font-size: 15px; }
+  .newsletter button { padding: 12px 28px; font-size: 15px; }
+  .newsletter div { max-width: 450px; }
+}
+
+/* 1024px and below */
+@media (max-width: 1024px) {
+  .newsletter h1 { font-size: 30px; }
+  .newsletter p { font-size: 15px; }
+  .newsletter input { padding: 11px 16px; font-size: 14px; }
+  .newsletter button { padding: 11px 26px; font-size: 14px; }
+  .newsletter div { max-width: 400px; }
+}
+
+/* 800px and below */
+@media (max-width: 800px) {
+  .newsletter h1 { font-size: 28px; }
+  .newsletter p { font-size: 14px; }
+  .newsletter input { padding: 10px 14px; font-size: 13px; }
+  .newsletter button { padding: 10px 24px; font-size: 13px; }
+  .newsletter div { max-width: 350px; }
+}
+
+/* 500px and below → stack input & button vertically */
+@media (max-width: 500px) {
+  .newsletter h1 { font-size: 24px; }
+  .newsletter p { font-size: 13px; }
+
+  .newsletter div {
+    flex-direction: column;
+    gap: 12px;
+    max-width: 300px;
+    width: 100%;
+  }
+
+  .newsletter input { padding: 10px 14px; font-size: 12px; width: 100%; }
+  .newsletter button { padding: 10px 14px; font-size: 12px; width: 100%; }
+}

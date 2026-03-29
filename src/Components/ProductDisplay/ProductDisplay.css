@@ -1,0 +1,263 @@
+.productdisplay {
+  display: flex;
+  gap: 60px;
+  margin: 60px auto;   /* ✅ centered, auto margin instead of fixed 120px */
+  max-width: 1200px;   /* ✅ keeps content inside page */
+  padding: 0 20px;     /* ✅ adds side padding for safety */
+}
+
+/* ---------- LEFT ---------- */
+.productdisplay-left {
+  display: flex;
+  gap: 20px;
+}
+
+.productdisplay-img-list {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.productdisplay-img-list img {
+  height: 100px;
+  width: 100px;
+  object-fit: cover;
+  border: 1px solid #e0e0e0;
+  border-radius: 4px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.productdisplay-img-list img:hover {
+  border-color: #ff4141;
+}
+
+.productdisplay-main-img {
+  width: 400px;
+  height: 500px;
+  object-fit: cover;
+  border: 1px solid #e0e0e0;
+  border-radius: 6px;
+}
+
+/* ---------- RIGHT ---------- */
+.productdisplay-right {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+.productdisplay-right h1 {
+  font-size: 28px;
+  font-weight: 600;
+  color: #333;
+}
+
+.productdisplay-right-star {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.productdisplay-right-star img {
+  width: 18px;
+  height: 18px;
+}
+
+.productdisplay-right-star p {
+  font-size: 14px;
+  color: #777;
+  margin-left: 8px;
+}
+
+/* Prices */
+.productdisplay-right-prices {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+  font-size: 20px;
+}
+
+.productdisplay-right-price-old {
+  text-decoration: line-through;
+  color: #888;
+}
+
+.productdisplay-right-price-new {
+  color: #ff4141;
+  font-weight: 700;
+  font-size: 22px;
+}
+
+/* Description */
+.productdisplay-right-description {
+  font-size: 15px;
+  line-height: 1.6;
+  color: #555;
+  max-width: 90%;
+}
+
+/* Sizes */
+.productdisplay-right-size h1 {
+  font-size: 18px;
+  font-weight: 600;
+  margin-bottom: 10px;
+}
+
+.productdisplay-right-size div {
+  display: flex;
+  gap: 12px;
+}
+
+.productdisplay-right-size div div {
+  width: 40px;         /* ✅ equal width */
+  height: 40px;        /* ✅ equal height */
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: 1px solid #888;
+  border-radius: 4px;
+  font-size: 14px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.productdisplay-right-size div div:hover {
+  border-color: #ff4141;
+  background-color: #fff5f5;
+}
+
+/* Button */
+.productdisplay-right button {
+  width: 250px;
+  padding: 14px 0;
+  border: none;
+  outline: none;
+  background: #ff4141;
+  color: #fff;
+  font-size: 16px;
+  font-weight: 600;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.productdisplay-right button:hover {
+  background: #e03636;
+}
+
+/* Category */
+.productdisplay-right-category {
+  font-size: 15px;
+  color: #555;
+}
+
+.productdisplay-right-category span {
+  font-weight: 600;
+  color: #333;
+}
+
+
+/* ====RESPONSIVENESS==== */
+
+@media(max-width:1280px){
+  .productdisplay{ 
+    margin: 0px 60px;
+  }
+  .productdisplay-left{
+    gap: 10px;
+  }
+  .productdisplay-img-list{
+    gap: 10px;
+  }
+  .productdisplay-img-list img{
+    height: 120px;
+  }
+  .productdisplay-main-img{
+    width: auto;
+    height: 510px;
+  }
+  .productdisplay-right{
+    margin: 0px 30px;
+  }
+  .productdisplay-right h1{
+    font-size: 22px;
+  }
+  .productdisplay-right-star{
+    gap: 3px;
+    font-size: 13px;
+  }
+  .productdisplay-right-prices{
+    margin: 10px 0px;
+    font-size: 18px;
+  }
+  .productdisplay-right-description{
+    font-size: 13px;
+  }
+  .productdisplay-right-size h1{
+    margin-top: 20px;
+    font-size: 20px ;
+  }
+  .productdisplay-right-size div{
+    padding: 14px 20px;
+  }
+  .productdisplay-right button{
+    width: 150px;
+    padding: 15px 0px;
+    margin-bottom: 20px;
+  }
+  .productdisplay-right-category{
+    margin-top: 5px;
+    font-size: 14px;
+  }
+}
+
+@media(max-width:1024px){
+  .productdisplay{ 
+    margin: 0px 30px;
+  }
+  .productdisplay-left{
+    gap: 5px;
+  }
+  .productdisplay-img-list{
+    height: 80px;
+  }
+  .productdisplay-img-list img{
+    width: auto;
+    height: 510px;
+  }
+  .productdisplay-right{
+    margin: 0px 30px;
+  }
+  .productdisplay-right h1{
+    font-size: 22px;
+  }
+  .productdisplay-right-star{
+    gap: 3px;
+    font-size: 13px;
+  }
+  .productdisplay-right-prices{
+    margin: 10px 0px;
+    font-size: 18px;
+  }
+  .productdisplay-right-description{
+    font-size: 13px;
+  }
+  .productdisplay-right-size h1{
+    margin-top: 20px;
+    font-size: 20px ;
+  }
+  .productdisplay-right-size div{
+    padding: 14px 20px;
+  }
+  .productdisplay-right button{
+    width: 150px;
+    padding: 15px 0px;
+    margin-bottom: 20px;
+  }
+  .productdisplay-right-category{
+    margin-top: 5px;
+    font-size: 14px;
+  }
+}

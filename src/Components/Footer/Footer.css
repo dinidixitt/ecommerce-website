@@ -1,0 +1,151 @@
+.footer {
+  width: 80%;
+  margin: 40px auto 0px;
+  padding: 40px 20px;
+  border-radius: 15px;
+  background: white;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 30px;
+}
+
+.footer-content {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 25px;
+}
+
+.footer-logo {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.footer-logo img {
+  width: 50px;
+  height: auto;
+}
+
+.footer-logo p {
+  font-size: 26px;
+  font-weight: 700;
+  color: #171717;
+}
+
+.footer-links {
+  list-style: none;
+  display: flex;
+  gap: 30px;
+  padding: 0;
+  margin: 0;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+.footer-links li {
+  font-size: 18px;
+  font-weight: 500;
+  color: #5a5a5a;
+  cursor: pointer;
+  transition: color 0.3s ease;
+}
+
+.footer-links li:hover {
+  color: #ff4141;
+}
+
+.footer-social {
+  display: flex;
+  gap: 20px;
+}
+
+.footer-social img {
+  width: 35px;
+  height: 35px;
+  cursor: pointer;
+  transition: transform 0.3s ease;
+}
+
+.footer-social img:hover {
+  transform: translateY(-4px);
+}
+
+.footer-bottom {
+  text-align: center;
+  width: 100%;
+}
+
+.footer-bottom hr {
+  border: none;
+  height: 1px;
+  background: #ccc;
+  margin-bottom: 12px;
+}
+
+.footer-bottom p {
+  font-size: 14px;
+  color: #7a7a7a;
+}
+
+/* ===== RESPONSIVE ===== */
+
+/* 1280px and below */
+@media (max-width: 1280px) {
+  .footer-logo p {
+    font-size: 24px;
+  }
+  .footer-links li {
+    font-size: 16px;
+  }
+  .footer-social img {
+    width: 32px;
+    height: 32px;
+  }
+}
+
+/* 1024px and below */
+@media (max-width: 1024px) {
+  .footer-logo p {
+    font-size: 22px;
+  }
+  .footer-links li {
+    font-size: 15px;
+  }
+  .footer-social img {
+    width: 30px;
+    height: 30px;
+  }
+}
+
+/* 800px and below */
+@media (max-width: 800px) {
+  .footer-logo p {
+    font-size: 20px;
+  }
+  .footer-links li {
+    font-size: 14px;
+  }
+  .footer-social img {
+    width: 28px;
+    height: 28px;
+  }
+}
+
+/* 500px and below */
+@media (max-width: 500px) {
+  .footer-logo p {
+    font-size: 18px;
+  }
+  .footer-links li {
+    font-size: 13px;
+  }
+  .footer-social img {
+    width: 26px;
+    height: 26px;
+  }
+  .footer-bottom p {
+    font-size: 12px;
+  }
+}

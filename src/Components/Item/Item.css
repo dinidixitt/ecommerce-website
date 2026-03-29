@@ -1,0 +1,104 @@
+.item {
+  width: 100%;
+  max-width: 230px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.item:hover {
+  transform: scale(1.05);
+  box-shadow: 0 6px 16px rgba(0,0,0,0.15);
+}
+
+.item img {
+  width: 100%;
+  height: auto;
+  border-radius: 8px;
+  object-fit: cover;
+  background: #fff; 
+}
+
+.item p {
+  margin: 6px 0;
+  font-size: 16px;
+  font-weight: 500;
+  color: #171717;
+  text-align: center;
+}
+
+.item-prices {
+  display: flex;
+  gap: 15px;
+  justify-content: center;
+  align-items: center;
+}
+
+.item-price-new {
+  color: #374151;
+  font-size: 16px;
+  font-weight: 600;
+}
+
+.item-price-old {
+  color: #8c8c8c;
+  text-decoration: line-through;
+  font-size: 14px;
+  font-weight: 500;
+}
+
+/* ===== RESPONSIVE ===== */
+
+/* 1280px and below */
+@media (max-width: 1280px) {
+  .item p {
+    font-size: 15px;
+  }
+  .item-price-new {
+    font-size: 15px;
+  }
+  .item-price-old {
+    font-size: 13px;
+  }
+}
+
+/* 1024px and below */
+@media (max-width: 1024px) {
+  .item p {
+    font-size: 14px;
+  }
+  .item-price-new {
+    font-size: 14px;
+  }
+  .item-price-old {
+    font-size: 12px;
+  }
+}
+
+/* 800px and below */
+@media (max-width: 800px) {
+  .item p {
+    font-size: 13px;
+  }
+  .item-price-new {
+    font-size: 13px;
+  }
+  .item-price-old {
+    font-size: 12px;
+  }
+}
+
+/* 500px and below */
+@media (max-width: 500px) {
+  .item p {
+    font-size: 12px;
+  }
+  .item-price-new {
+    font-size: 12px;
+  }
+  .item-price-old {
+    font-size: 11px;
+  }
+}
